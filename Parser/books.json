@@ -1,0 +1,282 @@
+[
+    {
+        "name": "On the Road (Duluoz Legend)",
+        "price": 32.36,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Old Records Never Die: One Man's Quest for His Vinyl and His Past",
+        "price": 55.66,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Off Sides (Off #1)",
+        "price": 39.45,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Of Mice and Men",
+        "price": 47.11,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Myriad (Prentor #1)",
+        "price": 58.75,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "My Perfect Mistake (Over the Top #1)",
+        "price": 38.92,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Ms. Marvel, Vol. 1: No Normal (Ms. Marvel (2014-2015) #1)",
+        "price": 39.39,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Meditations",
+        "price": 25.89,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Matilda",
+        "price": 28.34,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "Lost Among the Living",
+        "price": 27.7,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Lord of the Flies",
+        "price": 24.89,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Listen to Me (Fusion #1)",
+        "price": 58.99,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Kitchens of the Great Midwest",
+        "price": 57.2,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Jane Eyre",
+        "price": 38.43,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Imperfect Harmony",
+        "price": 34.74,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Icing (Aces Hockey #2)",
+        "price": 40.44,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1)",
+        "price": 45.24,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Having the Barbarian's Baby (Ice Planet Barbarians #7.5)",
+        "price": 34.96,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Giant Days, Vol. 1 (Giant Days #1-4)",
+        "price": 56.76,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Fruits Basket, Vol. 1 (Fruits Basket #1)",
+        "price": 40.28,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Frankenstein",
+        "price": 38.0,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Forever Rockers (The Rocker #12)",
+        "price": 28.8,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Fighting Fate (Fighting #6)",
+        "price": 39.24,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Emma",
+        "price": 32.93,
+        "currency": "GBP",
+        "score": 2,
+        "max_score": 5
+    },
+    {
+        "name": "Eat, Pray, Love",
+        "price": 51.32,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Deep Under (Walker Security #1)",
+        "price": 47.09,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Choosing Our Religion: The Spiritual Lives of America's Nones",
+        "price": 28.42,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Charlie and the Chocolate Factory (Charlie Bucket #1)",
+        "price": 22.85,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Charity's Cross (Charles Towne Belles #4)",
+        "price": 41.24,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "Bright Lines",
+        "price": 39.07,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Bridget Jones's Diary (Bridget Jones #1)",
+        "price": 29.82,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "Bounty (Colorado Mountain #7)",
+        "price": 37.26,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "Blood Defense (Samantha Brinkman #1)",
+        "price": 20.3,
+        "currency": "GBP",
+        "score": 3,
+        "max_score": 5
+    },
+    {
+        "name": "Bleach, Vol. 1: Strawberry and the Soul Reapers (Bleach #1)",
+        "price": 34.65,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "Beyond Good and Evil",
+        "price": 43.38,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "Alice in Wonderland (Alice's Adventures in Wonderland #1)",
+        "price": 55.53,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1)",
+        "price": 57.06,
+        "currency": "GBP",
+        "score": 4,
+        "max_score": 5
+    },
+    {
+        "name": "A Spy's Devotion (The Regency Spies of London #1)",
+        "price": 16.97,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    },
+    {
+        "name": "1st to Die (Women's Murder Club #1)",
+        "price": 53.98,
+        "currency": "GBP",
+        "score": 1,
+        "max_score": 5
+    },
+    {
+        "name": "1,000 Places to See Before You Die",
+        "price": 26.08,
+        "currency": "GBP",
+        "score": 5,
+        "max_score": 5
+    }
+]
